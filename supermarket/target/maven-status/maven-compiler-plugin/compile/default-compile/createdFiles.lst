@@ -1,0 +1,11 @@
+com/supermarket/entity/Order.class
+com/supermarket/ui/ConsoleUI.class
+com/supermarket/entity/CartItem.class
+com/supermarket/SupermarketApplication.class
+com/supermarket/config/RedisConfig.class
+com/supermarket/promotion/Promotion.class
+com/supermarket/promotion/GlobalFullReductionPromotion.class
+com/supermarket/promotion/GlobalDiscountPromotion.class
+com/supermarket/service/SupermarketService.class
+com/supermarket/entity/Fruit.class
+com/supermarket/promotion/PromotionLevel.class

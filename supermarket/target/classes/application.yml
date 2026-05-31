@@ -1,0 +1,12 @@
+spring:
+  redis:
+    host: localhost
+    port: 6379
+    password: long080588
+  
+
+default-products:
+  apple: { name: "苹果", price: 8.00 }
+  strawberry: { name: "草莓", price: 13.00 }
+  mango: { name: "芒果", price: 20.00 }
+ 
